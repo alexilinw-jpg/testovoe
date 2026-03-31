@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Как выбрать белое вино — советы сомелье SimpleWine</title>
+<meta name="description" content="Объясняем, как выбрать белое вино по вкусу, блюду и поводу. Советы сомелье SimpleWine — от сухого до десертного.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0f0e0c;
+    --bg-card: #1a1814;
+    --bg-light: #211f1b;
+    --gold: #c9a96e;
+    --gold-light: #e0c899;
+    --cream: #f5f0e8;
+    --muted: #8a8070;
+    --border: #2e2b25;
+    --accent: #7a3b2e;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--cream);
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 300;
+    line-height: 1.8;
+    font-size: 15px;
+  }
+
+  /* HEADER */
+  header {
+    border-bottom: 1px solid var(--border);
+    padding: 20px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    background: var(--bg);
+    z-index: 100;
+  }
+
+  .logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    font-weight: 300;
+    letter-spacing: 0.15em;
+    color: var(--cream);
+    text-decoration: none;
+    text-transform: uppercase;
+  }
+
+  .logo span { color: var(--gold); }
+
+  nav {
+    display: flex;
+    gap: 32px;
+  }
+
+  nav a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    transition: color 0.2s;
+  }
+
+  nav a:hover { color: var(--gold); }
+
+  /* HERO */
+  .hero {
+    max-width: 860px;
+    margin: 80px auto 0;
+    padding: 0 40px;
+    text-align: center;
+  }
+
+  .hero-label {
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 24px;
+    display: block;
+  }
+
+  h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(42px, 6vw, 72px);
+    font-weight: 300;
+    line-height: 1.1;
+    color: var(--cream);
+    margin-bottom: 24px;
+    letter-spacing: -0.01em;
+  }
+
+  h1 em {
+    font-style: italic;
+    color: var(--gold-light);
+  }
+
+  .hero-meta {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    margin-top: 32px;
+    padding-top: 32px;
+    border-top: 1px solid var(--border);
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .divider-ornament {
+    text-align: center;
+    margin: 60px 0;
+    color: var(--gold);
+    font-size: 18px;
+    letter-spacing: 12px;
+    opacity: 0.5;
+  }
+
+  /* ARTICLE LAYOUT */
+  article {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 40px 100px;
+  }
+
+  .lead {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    font-weight: 300;
+    line-height: 1.6;
+    color: var(--cream);
+    opacity: 0.9;
+    margin-bottom: 48px;
+    border-left: 2px solid var(--gold);
+    padding-left: 28px;
+    font-style: italic;
+  }
+
+  p {
+    margin-bottom: 20px;
+    color: #c8bfb0;
+    line-height: 1.85;
+  }
+
+  h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 34px;
+    font-weight: 300;
+    color: var(--cream);
+    margin: 64px 0 24px;
+    letter-spacing: 0.01em;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin: 36px 0 12px;
+  }
+
+  strong {
+    color: var(--cream);
+    font-weight: 500;
+  }
+
+  /* WINE TYPE CARDS */
+  .wine-types {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px;
+    margin: 32px 0;
+    background: var(--border);
+  }
+
+  .wine-card {
+    background: var(--bg-card);
+    padding: 28px;
+    transition: background 0.2s;
+  }
+
+  .wine-card:hover { background: var(--bg-light); }
+
+  .wine-card-type {
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 10px;
+    display: block;
+  }
+
+  .wine-card-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    font-weight: 400;
+    color: var(--cream);
+    margin-bottom: 10px;
+  }
+
+  .wine-card p {
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0;
+  }
+
+  /* PAIRING TABLE */
+  .pairing-grid {
+    margin: 32px 0;
+    border: 1px solid var(--border);
+  }
+
+  .pairing-row {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .pairing-row:last-child { border-bottom: none; }
+
+  .pairing-dish {
+    padding: 20px 24px;
+    background: var(--bg-card);
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--gold);
+    display: flex;
+    align-items: center;
+    border-right: 1px solid var(--border);
+  }
+
+  .pairing-wine {
+    padding: 20px 24px;
+    font-size: 14px;
+    color: #c8bfb0;
+    display: flex;
+    align-items: center;
+  }
+
+  /* GRAPE VARIETALS */
+  .varietal-block {
+    margin: 24px 0;
+    padding: 28px 32px;
+    background: var(--bg-card);
+    border-left: 3px solid var(--gold);
+    position: relative;
+  }
+
+  .varietal-block::before {
+    content: attr(data-grape);
+    position: absolute;
+    top: -10px;
+    left: 32px;
+    background: var(--bg-card);
+    padding: 0 8px;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+
+  .varietal-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px;
+    font-weight: 400;
+    color: var(--cream);
+    margin-bottom: 12px;
+    font-style: italic;
+  }
+
+  .taste-tags {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin: 12px 0;
+  }
+
+  .tag {
+    padding: 4px 12px;
+    border: 1px solid var(--border);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    background: var(--bg);
+  }
+
+  /* TIP BLOCK */
+  .tip-block {
+    margin: 40px 0;
+    padding: 32px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    position: relative;
+  }
+
+  .tip-label {
+    position: absolute;
+    top: -11px;
+    left: 24px;
+    background: var(--bg-card);
+    padding: 0 10px;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    border: 1px solid var(--border);
+  }
+
+  /* MISTAKES */
+  .mistake-list {
+    margin: 24px 0;
+    list-style: none;
+  }
+
+  .mistake-list li {
+    padding: 16px 0;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    gap: 16px;
+    color: #c8bfb0;
+    font-size: 14px;
+  }
+
+  .mistake-list li:last-child { border-bottom: none; }
+
+  .mistake-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px;
+    color: var(--border);
+    line-height: 1;
+    min-width: 32px;
+    font-weight: 300;
+  }
+
+  /* LABEL TIPS */
+  .label-tips {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px;
+    margin: 28px 0;
+    background: var(--border);
+  }
+
+  .label-tip {
+    background: var(--bg-card);
+    padding: 24px;
+  }
+
+  .label-tip-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 42px;
+    color: var(--gold);
+    opacity: 0.3;
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+
+  .label-tip-title {
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--cream);
+    margin-bottom: 8px;
+  }
+
+  .label-tip p {
+    font-size: 13px;
+    margin: 0;
+  }
+
+  /* FAQ */
+  .faq-section {
+    margin-top: 80px;
+    padding-top: 60px;
+    border-top: 1px solid var(--border);
+  }
+
+  .faq-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 38px;
+    font-weight: 300;
+    color: var(--cream);
+    margin-bottom: 40px;
+  }
+
+  .faq-item {
+    border-bottom: 1px solid var(--border);
+  }
+
+  .faq-question {
+    width: 100%;
+    background: none;
+    border: none;
+    color: var(--cream);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    text-align: left;
+    padding: 24px 0;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    transition: color 0.2s;
+  }
+
+  .faq-question:hover { color: var(--gold); }
+
+  .faq-icon {
+    width: 20px;
+    height: 20px;
+    border: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 14px;
+    color: var(--gold);
+    transition: transform 0.3s;
+  }
+
+  .faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease, padding 0.3s ease;
+  }
+
+  .faq-answer.open {
+    max-height: 300px;
+    padding-bottom: 24px;
+  }
+
+  .faq-answer p {
+    font-size: 14px;
+    color: var(--muted);
+    margin: 0;
+    line-height: 1.8;
+  }
+
+  .faq-icon.open { transform: rotate(45deg); }
+
+  /* CTA */
+  .cta-block {
+    margin-top: 80px;
+    padding: 48px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    text-align: center;
+  }
+
+  .cta-block p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 24px;
+    font-style: italic;
+    color: var(--cream);
+    margin-bottom: 28px;
+  }
+
+  .btn {
+    display: inline-block;
+    padding: 14px 40px;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    transition: all 0.2s;
+  }
+
+  .btn:hover {
+    background: var(--gold);
+    color: var(--bg);
+  }
+
+  .btn-ghost {
+    border-color: var(--border);
+    color: var(--muted);
+    margin-left: 12px;
+  }
+
+  .btn-ghost:hover {
+    background: var(--border);
+    color: var(--cream);
+  }
+
+  /* FACT CALLOUT */
+  .fact {
+    margin: 32px 0;
+    padding: 24px 32px;
+    background: transparent;
+    border: 1px solid var(--gold);
+    position: relative;
+  }
+
+  .fact::before {
+    content: '◆';
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--bg);
+    padding: 0 8px;
+    color: var(--gold);
+    font-size: 12px;
+  }
+
+  .fact p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    font-style: italic;
+    color: var(--cream);
+    text-align: center;
+    margin: 0;
+    line-height: 1.6;
+  }
+
+  /* INLINE LINKS */
+  a.inline-link {
+    color: var(--gold);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(201,169,110,0.3);
+    transition: border-color 0.2s;
+  }
+
+  a.inline-link:hover { border-color: var(--gold); }
+
+  /* FOOTER */
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 32px 40px;
+    text-align: center;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  @media (max-width: 640px) {
+    header { padding: 16px 20px; }
+    nav { display: none; }
+    article { padding: 0 20px 60px; }
+    .hero { padding: 0 20px; }
+    .wine-types, .label-tips { grid-template-columns: 1fr; }
+    .pairing-row { grid-template-columns: 1fr; }
+    .pairing-dish { border-right: none; border-bottom: 1px solid var(--border); }
+    h2 { font-size: 26px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <a href="#" class="logo">Simple<span>Wine</span></a>
+  <nav>
+    <a href="#">Каталог</a>
+    <a href="#">Журнал</a>
+    <a href="#">О нас</a>
+    <a href="#">Доставка</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <span class="hero-label">Журнал SimpleWine · Гид по вину</span>
+  <h1>Как выбрать<br><em>белое вино</em></h1>
+  <div class="hero-meta">
+    <span>Время чтения: 8 минут</span>
+    <span>Автор: сомелье SimpleWine</span>
+    <span>Обновлено: 2025</span>
+  </div>
+</div>
+
+<div class="divider-ornament">· · ·</div>
+
+<article>
+
+  <p class="lead">
+    Белое вино — самая разнообразная категория в мире виноделия. Лёгкое и минеральное, плотное и маслянистое, сухое до пронзительности или насыщенное натуральным сахаром — выбор зависит не от случая, а от понимания нескольких базовых принципов.
+  </p>
+
+  <h2>Сухое, полусухое, полусладкое — в чём разница</h2>
+
+  <p>Главный вопрос при выборе белого вина — сколько в нём сахара. Не потому что сахар — это плохо или хорошо, а потому что именно он определяет, насколько вино будет свежим или мягким, с едой или само по себе.</p>
+
+  <p>Разница между типами — это количество остаточного сахара после завершения брожения. Чем полнее дрожжи переработали сахар из винограда, тем суше получается вино.</p>
+
+  <div class="wine-types">
+    <div class="wine-card">
+      <span class="wine-card-type">До 4 г/л сахара</span>
+      <div class="wine-card-name">Сухое</div>
+      <p>Чистый вкус, заметная кислотность, минимум сладости. Лучше раскрывается с едой, чем без неё. Именно здесь сортовые особенности чувствуются острее всего.</p>
+    </div>
+    <div class="wine-card">
+      <span class="wine-card-type">4–18 г/л сахара</span>
+      <div class="wine-card-name">Полусухое</div>
+      <p>Мягче и доступнее. Кислотность сглажена, вкус менее терпкий. Хороший выбор для тех, кому сухое кажется жёстким.</p>
+    </div>
+    <div class="wine-card">
+      <span class="wine-card-type">18–45 г/л сахара</span>
+      <div class="wine-card-name">Полусладкое</div>
+      <p>Ощутимая сладость, фруктовый аромат. Незаслуженно считается «простым» — немецкий Рислинг Spätlese формально полусладкий, но входит в число лучших вин мира.</p>
+    </div>
+    <div class="wine-card">
+      <span class="wine-card-type">Свыше 45 г/л сахара</span>
+      <div class="wine-card-name">Десертное</div>
+      <p>Насыщенный вкус, медовые и фруктовые тона. Подаётся в небольших бокалах. Французские Sauternes и венгерский Токай — эталоны жанра.</p>
+    </div>
+  </div>
+
+  <div class="fact">
+    <p>Немецкий Рислинг Spätlese — формально полусладкий, но его подают в лучших ресторанах мира. Сахар не делает вино простым.</p>
+  </div>
+
+
+  <h2>Какие блюда подходят к белому вину</h2>
+
+  <p>Базовое правило — кислотность вина работает как лимонный сок: освежает и подчёркивает вкус блюда. Чем нежнее еда, тем легче должно быть <a href="#" class="inline-link">белое вино</a>. Чем насыщеннее блюдо — тем плотнее вино.</p>
+
+  <div class="pairing-grid">
+    <div class="pairing-row">
+      <div class="pairing-dish">Рыба и морепродукты</div>
+      <div class="pairing-wine">Сухое с высокой кислотностью — <strong>Совиньон блан, Верментино, Мюскаде</strong>. Минеральность вина усиливает морской вкус блюда.</div>
+    </div>
+    <div class="pairing-row">
+      <div class="pairing-dish">Паста со сливочным соусом</div>
+      <div class="pairing-wine">Выдержанное <strong>Шардоне</strong> с нотами масла и ванили — жирность блюда и жирность вина уравновешивают друг друга.</div>
+    </div>
+    <div class="pairing-row">
+      <div class="pairing-dish">Птица и свинина</div>
+      <div class="pairing-wine">Лёгкое сухое или полусухое. <strong>Пино Гри, Грюнер Вельтлинер</strong> — универсальные варианты к белому мясу.</div>
+    </div>
+    <div class="pairing-row">
+      <div class="pairing-dish">Мягкие и сливочные сыры</div>
+      <div class="pairing-wine">Фруктовое полусухое или <strong>игристое</strong> — кислотность пузырьков режет жирность сыра.</div>
+    </div>
+    <div class="pairing-row">
+      <div class="pairing-dish">Острые блюда</div>
+      <div class="pairing-wine">Полусладкое. Остаточный сахар смягчает жгучесть. <strong>Рислинг Spätlese</strong> — классика к азиатской кухне.</div>
+    </div>
+  </div>
+
+  <p>Белое вино к рыбе — одно из самых устойчивых сочетаний в гастрономии. Но важнее не правило, а принцип: вино не должно перебивать блюдо и не должно теряться на его фоне.</p>
+
+
+  <h2>Основные сорта белого винограда</h2>
+
+  <p>Хорошие белые вина начинаются с понимания сорта. Вот три, которые стоит знать в первую очередь.</p>
+
+  <div class="varietal-block" data-grape="Сорт №1">
+    <div class="varietal-name">Шардоне</div>
+    <div class="taste-tags">
+      <span class="tag">Яблоко</span>
+      <span class="tag">Груша</span>
+      <span class="tag">Цитрус</span>
+      <span class="tag">Ваниль (дуб)</span>
+      <span class="tag">Сливочное масло</span>
+    </div>
+    <p>Самый популярный белый сорт. Без выдержки в дубе — свежий и фруктовый. После дуба — плотный, с нотами ванили и сливок. На этикетке ищите слово <strong>Unoaked</strong> для невыдержанного варианта. Лучшие образцы — белая Бургундия (Chablis, Meursault), Новый Свет даёт более мягкие версии.</p>
+  </div>
+
+  <div class="varietal-block" data-grape="Сорт №2">
+    <div class="varietal-name">Совиньон блан</div>
+    <div class="taste-tags">
+      <span class="tag">Крыжовник</span>
+      <span class="tag">Грейпфрут</span>
+      <span class="tag">Трава</span>
+      <span class="tag">Базилик</span>
+    </div>
+    <p>Узнаётся сразу — травянистый, с нотами зелёных трав и цитруса. Классика к <a href="#" class="inline-link">рыбе и морепродуктам</a>. Лучшие регионы: долина Луара (Sancerre, Pouilly-Fumé) и Новая Зеландия (Мальборо). Шардоне или Совиньон блан — выбирайте первое для мягких сливочных блюд, второе для рыбы и лёгких салатов.</p>
+  </div>
+
+  <div class="varietal-block" data-grape="Сорт №3">
+    <div class="varietal-name">Рислинг</div>
+    <div class="taste-tags">
+      <span class="tag">Персик</span>
+      <span class="tag">Абрикос</span>
+      <span class="tag">Лайм</span>
+      <span class="tag">Мёд</span>
+      <span class="tag">Бензин*</span>
+    </div>
+    <p>Самый недооценённый сорт. Бывает от абсолютно сухого до медово-сладкого. Всегда с высокой кислотностью, которая делает его живым и долговечным. *Аромат бензина у выдержанного Рислинга — знак качества, а не дефект. Немецкий и эльзасский — принципиально разные стили.</p>
+  </div>
+
+  <h3>Другие сорта, которые стоит знать</h3>
+  <p><strong>Пино Гри</strong> — мягкое, с персиковыми нотами, универсальное к еде. <strong>Грюнер Вельтлинер</strong> — австрийский сорт, пряный и минеральный, идеален к закускам. <strong>Мальвазия</strong> и <strong>Верментино</strong> — средиземноморские, сочные и ароматные, созданы для морепродуктов.</p>
+
+
+  <h2>На что смотреть при покупке</h2>
+
+  <p>Этикетка рассказывает всё, если знать, что искать.</p>
+
+  <div class="label-tips">
+    <div class="label-tip">
+      <div class="label-tip-num">01</div>
+      <div class="label-tip-title">Сорт винограда</div>
+      <p>Если указан — уже понятен базовый вкусовой профиль. Шардоне и Рислинг ведут себя предсказуемо вне зависимости от страны.</p>
+    </div>
+    <div class="label-tip">
+      <div class="label-tip-num">02</div>
+      <div class="label-tip-title">Регион и страна</div>
+      <p>Бургундское и чилийское Шардоне — разные вина. Регион определяет климат, а климат — кислотность и плотность.</p>
+    </div>
+    <div class="label-tip">
+      <div class="label-tip-num">03</div>
+      <div class="label-tip-title">Год урожая</div>
+      <p>Для недорогих вин берите свежий урожай (2–3 года). Рислинг и белая Бургундия выигрывают от выдержки.</p>
+    </div>
+    <div class="label-tip">
+      <div class="label-tip-num">04</div>
+      <div class="label-tip-title">Слово «Reserva»</div>
+      <p>Означает разное в разных странах. В Испании — минимум 6 месяцев в дубе. В других странах — просто маркетинг. Не ориентируйтесь только на него.</p>
+    </div>
+  </div>
+
+  <div class="tip-block">
+    <span class="tip-label">Совет сомелье</span>
+    <p>Небольшие хозяйства с указанием конкретного виноградника (Premier Cru, Einzellage, Single Vineyard) почти всегда интереснее, чем региональные бленды крупных производителей в той же ценовой категории.</p>
+  </div>
+
+
+  <h2>Частые ошибки при выборе белого вина</h2>
+
+  <ul class="mistake-list">
+    <li>
+      <span class="mistake-num">01</span>
+      <div><strong>Выбирать по «красивой этикетке».</strong> Дизайн бутылки не коррелирует с качеством вина. Особенно в массовом сегменте, где упаковка — главный маркетинговый инструмент.</div>
+    </li>
+    <li>
+      <span class="mistake-num">02</span>
+      <div><strong>Считать полусладкое «несерьёзным».</strong> Лучшие Рислинги мира — полусладкие. Сахар в вине — не признак дешевизны, а стилистический выбор.</div>
+    </li>
+    <li>
+      <span class="mistake-num">03</span>
+      <div><strong>Пить белое вино тёплым.</strong> Оптимальная температура подачи — 8–12°C для лёгких вин, 12–14°C для плотных выдержанных. Тёплое белое теряет свежесть и кажется плоским.</div>
+    </li>
+    <li>
+      <span class="mistake-num">04</span>
+      <div><strong>Брать большой бокал для белого.</strong> Тюльпановидный средний бокал концентрирует аромат. Бордоский бокал — для красных. Разница ощутима.</div>
+    </li>
+    <li>
+      <span class="mistake-num">05</span>
+      <div><strong>Хранить открытую бутылку без пробки при комнатной температуре.</strong> Открытое белое вино живёт 1–3 дня в холодильнике с плотно закрытой пробкой. После — теряет аромат и свежесть.</div>
+    </li>
+  </ul>
+
+
+  <!-- FAQ SECTION -->
+  <section class="faq-section" itemscope itemtype="https://schema.org/FAQPage">
+    <h2 class="faq-title">Популярные вопросы</h2>
+
+    <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        <span itemprop="name">При какой температуре подавать белое вино?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        <p itemprop="text">Лёгкие и ароматные белые (Совиньон блан, Пино Гри, Рислинг) — 8–10°C, прямо из холодильника. Плотные выдержанные (Шардоне в дубе, белая Бургундия) — 12–14°C, дайте им 10–15 минут после холодильника. Слишком холодное вино теряет аромат, слишком тёплое — свежесть.</p>
+      </div>
+    </div>
+
+    <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        <span itemprop="name">Сколько хранится открытая бутылка белого вина?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        <p itemprop="text">1–3 дня в холодильнике с плотно закрытой пробкой. Плотные выдержанные вина держатся дольше — до 3–4 дней. Вакуумная пробка продлевает жизнь на день-два. После третьего дня вино не испортится, но потеряет свежесть и аромат.</p>
+      </div>
+    </div>
+
+    <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        <span itemprop="name">Можно ли готовить с белым вином?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        <p itemprop="text">Да, и это один из лучших способов использовать остатки открытой бутылки. Для ризотто, соусов, тушения рыбы и мидий подходит сухое белое с хорошей кислотностью. Правило простое: готовьте с тем вином, которое готовы пить. Плохое вино не улучшит блюдо.</p>
+      </div>
+    </div>
+
+    <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        <span itemprop="name">Белое вино — всегда из белого винограда?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        <p itemprop="text">Нет. Некоторые белые вина делают из тёмного винограда — например, Blanc de Noirs в шампанском производят из Пино Нуар. Цвет вину даёт не мякоть, а кожица ягоды. Если давить тёмный виноград без контакта с кожицей, сок будет почти бесцветным.</p>
+      </div>
+    </div>
+
+    <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        <span itemprop="name">Чем отличается белое вино от оранжевого?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        <p itemprop="text">Оранжевое (янтарное) вино делают из белого винограда, но с длительным контактом сока с кожицей — как при производстве красного. Отсюда янтарный цвет, повышенная танинность и более сложный, иногда окисленный вкус. Это не дефект, а стиль — натуральное виноделие с тысячелетней историей в Грузии и Словении.</p>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- CTA -->
+  <div class="cta-block">
+    <p>Найдите своё белое вино в каталоге SimpleWine — более 400 наименований с фильтрами по стилю, региону и сочетаниям с едой</p>
+    <a href="#" class="btn">Перейти в каталог</a>
+    <a href="#" class="btn btn-ghost">Игристые вина</a>
+  </div>
+
+</article>
+
+<footer>
+  © SimpleWine · Журнал о вине · Продажа алкоголя лицам старше 18 лет
+</footer>
+
+<script>
+  function toggleFaq(btn) {
+    const answer = btn.nextElementSibling;
+    const icon = btn.querySelector('.faq-icon');
+    const isOpen = answer.classList.contains('open');
+
+    document.querySelectorAll('.faq-answer.open').forEach(el => {
+      el.classList.remove('open');
+      el.previousElementSibling.querySelector('.faq-icon').classList.remove('open');
+      el.previousElementSibling.querySelector('.faq-icon').textContent = '+';
+    });
+
+    if (!isOpen) {
+      answer.classList.add('open');
+      icon.classList.add('open');
+      icon.textContent = '+';
+    }
+  }
+</script>
+
+</body>
+</html>
